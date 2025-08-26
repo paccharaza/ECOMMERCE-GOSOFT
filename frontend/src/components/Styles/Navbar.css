@@ -1,0 +1,48 @@
+.navbar {
+  background-color: #3498db; /* Blue background color */
+  color: white; /* Text color */
+  padding: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* Optional: Add shadow for depth */
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-title-container {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-icon {
+  width: 40px; /* Adjust the width of the icon */
+  height: auto; /* Maintain aspect ratio */
+  margin-right: 10px; /* Space between icon and title */
+}
+
+.navbar-title {
+  font-size: 1.5rem; /* Adjust the font size of the title */
+  font-weight: bold; /* Optional: Make the title bold */
+}
+
+.navbar-nav {
+  list-style-type: none;
+  display: flex;
+}
+
+.nav-item {
+  margin-right: 15px; /* Space between nav items */
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  border-radius: 5px; /* Optional: Add rounded corners to links */
+}
+
+.nav-link:hover {
+  background-color: #2980b9; /* Darker background color on hover */
+}

@@ -1,0 +1,139 @@
+.book-list-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.book-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  width: 100%;
+  justify-content: center;
+}
+
+
+
+.book-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.book-image-container {
+  text-align: center;
+}
+
+.book-image {
+  max-width: 100%;
+  height: auto;
+}
+
+.book-details {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center the content horizontally */
+  text-align: center;
+}
+
+.book-details h3 {
+  margin-bottom: 10px;
+}
+
+.book-details .price {
+  font-weight: bold;
+  font-size: 1.2em;
+  color: #007bff;
+  margin: 10px 0; /* Add some margin for spacing */
+  width: 100%; /* Ensure the price text takes the full width */
+  text-align: center; /* Center the text */
+}
+
+.view-button {
+  padding: 8px 16px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  align-self: center; /* Center the button horizontally */
+  margin-top: 10px; /* Add some margin for spacing */
+}
+
+.view-button:hover {
+  background-color: #0056b3;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+.book-item {
+  position: relative; /* Ensure relative positioning for absolute icon */
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease-in-out;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.edit-icon {
+  position: absolute; /* Position icon absolutely */
+  top: 10px; /* Adjust top position as needed */
+  right: 30px; /* Adjust right position as needed */
+  font-size: 24px; /* Increase icon size */
+  color: #007bff; /* Color of the pencil icon */
+}
+.edit-icon:hover {
+  color: rgba(229, 197, 14, 0.966);
+}
+
+.pagination {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.pagination button {
+  padding: 8px 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 0 10px;
+}
+
+.pagination button:disabled {
+  background-color: #ddd;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  font-size: 1.2em;
+}
+.delete-icon{
+  position: absolute; /* Position icon absolutely */
+  top: 50px; /* Adjust top position as needed */
+  right: 28px; /* Adjust right position as needed */
+  font-size: 13px; /* Increase icon size */
+  color: #007bff; /* Color of the pencil icon */
+}
+.delete-icon:hover {
+  color: red;
+}
+@media (max-width: 900px) {
+  .book-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .book-list {
+    grid-template-columns: 1fr;
+  }
+}

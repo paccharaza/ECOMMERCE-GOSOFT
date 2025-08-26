@@ -1,0 +1,58 @@
+.edit-book {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    text-align: center; /* จัดให้เนื้อหาอยู่กึ่งกลาง */
+  }
+  
+  .edit-book h2 {
+    margin-bottom: 20px;
+  }
+  
+  .edit-book form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .edit-book input,
+  .edit-book textarea {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+  }
+  
+  .edit-book textarea {
+    height: 150px;
+  }
+  
+  .edit-book button {
+    padding: 10px 20px;
+    background-color: #28a745; /* เปลี่ยนสีเป็นเขียว */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+  }
+  
+  .edit-book button:hover {
+    background-color: #218838; /* เปลี่ยนสี hover */
+  }
+  
+  .edit-book .current-image {
+    margin: 0 auto 10px; /* ให้รูปภาพอยู่กึ่งกลาง */
+  }
+  
+  .edit-book .current-image img {
+    max-width: 200px; /* เลือกขนาดที่ต้องการ */
+    height: auto; /* ให้รูปภาพปรับสูงตามอัตราส่วน */
+    display: block; /* ให้รูปภาพอยู่ในบรรทัดเดียวกับกล่องของมัน */
+    margin: 0 auto 10px; /* ให้รูปภาพอยู่กึ่งกลางและมีระยะห่างด้านล่าง */
+  }
+  

@@ -1,0 +1,47 @@
+.add-book {
+  max-width: 800px; /* กำหนดความกว้างสูงสุดของเนื้อหา */
+  margin: 20px auto; /* จัดให้เนื้อหาอยู่ตรงกลางของหน้าจอ */
+  padding: 30px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1); /* เพิ่มเอฟเฟก์ท์เงาเพื่อเน้นขอบ */
+}
+
+.add-book form {
+  display: flex;
+  flex-direction: column;
+}
+
+.add-book label {
+  margin-bottom: 10px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.add-book input,
+.add-book textarea {
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.add-book textarea {
+  height: 150px; /* เพิ่มความสูงของ textarea */
+}
+
+.add-book button {
+  padding: 12px 24px;
+  background-color: #28a745; /* เปลี่ยนสีปุ่มเป็นสีเขียว */
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.add-book button:hover {
+  background-color: #218838; /* เปลี่ยนสีปุ่มเป็นสีเขียวเข้มเมื่อ hover */
+}

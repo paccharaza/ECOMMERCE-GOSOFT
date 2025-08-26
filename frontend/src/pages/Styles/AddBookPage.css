@@ -1,0 +1,11 @@
+.page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100%; /* ทำให้เป็นกว้างเต็มหน้าจอ */
+    max-width: 1200px; /* กำหนดความกว้างสูงสุด */
+    margin: 0 auto; /* จัดตำแหน่งตรงกลาง */
+    padding: 20px; /* เพิ่มช่องว่างรอบขอบ */
+  }
+  
